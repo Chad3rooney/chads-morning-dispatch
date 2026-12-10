@@ -2,24 +2,24 @@
   ".FTSE": {
     "currency": "GBP",
     "day_high": 10986.25,
-    "day_low": 10966.01,
+    "day_low": 10939.61,
     "day_open": 10978.75,
     "name": "FTSE 100",
     "prev_close": 10978.17,
-    "price": 10971.57,
-    "ts": "2026-12-10T08:21:15Z",
+    "price": 10944.84,
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 11025.61,
     "year_low": 9670.46
   },
   ".GDAXI": {
     "currency": "EUR",
-    "day_high": 25949.67,
-    "day_low": 25905.18,
+    "day_high": 25952.24,
+    "day_low": 25841.09,
     "day_open": 25913.44,
     "name": "Germany DAX",
-    "prev_close": 25975.260000000002,
-    "price": 25938.04,
-    "ts": "2026-12-10T08:21:15Z",
+    "prev_close": 25975.26,
+    "price": 25851.91,
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 27001.67,
     "year_low": 21863.81
   },
@@ -30,8 +30,8 @@
     "day_open": 22348.38,
     "name": "Hang Seng Index",
     "prev_close": 22443.29,
-    "price": 22442.04,
-    "ts": "2026-12-10T08:21:15Z",
+    "price": 22424.43,
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 28056.1,
     "year_low": 21915.88
   },
@@ -43,7 +43,7 @@
     "name": "Nikkei 225 Index",
     "prev_close": 59354.99,
     "price": 59814.04,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 72831.73,
     "year_low": 48643.78
   },
@@ -55,7 +55,7 @@
     "name": "Iron Ore 62% N China (Dec'26)",
     "prev_close": 91.46,
     "price": 91.46,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 91.46,
     "year_low": 0.0
   },
@@ -67,7 +67,7 @@
     "name": "Apple Inc.",
     "prev_close": 354.04999999999995,
     "price": 352.27,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 360.83,
     "year_low": 243.42
   },
@@ -79,9 +79,9 @@
     "name": "Australia 10 Year Bond",
     "prev_close": 4.752,
     "price": 4.742,
-    "ts": "2026-12-10T08:21:15Z",
-    "year_high": 96.45,
-    "year_low": 4.73
+    "ts": "2026-12-10T08:50:05Z",
+    "year_high": 5.46,
+    "year_low": 4.63
   },
   "AU2Y": {
     "currency": null,
@@ -89,21 +89,21 @@
     "day_low": 4.654,
     "day_open": 4.659,
     "name": "Australia 2 Year Bond",
-    "prev_close": 4.679,
-    "price": 4.673,
-    "ts": "2026-12-10T08:21:15Z",
-    "year_high": 96.7,
-    "year_low": 4.65
+    "prev_close": 4.678999999999999,
+    "price": 4.669,
+    "ts": "2026-12-10T08:50:05Z",
+    "year_high": 5.11,
+    "year_low": 3.96
   },
   "AUDUSD=X": {
     "currency": null,
     "day_high": 0.6603,
-    "day_low": 0.6567,
+    "day_low": 0.6566,
     "day_open": 0.6598,
     "name": "AUD/USD",
     "prev_close": 0.6602,
-    "price": 0.6564,
-    "ts": "2026-12-10T08:21:15Z",
+    "price": 0.6569,
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 0.73,
     "year_low": 0.66
   },
@@ -115,7 +115,7 @@
     "name": "ANTIPA MINERALS LIMITED",
     "prev_close": 0.365,
     "price": 0.365,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": null,
     "year_low": null
   },
@@ -127,7 +127,7 @@
     "name": "Black Horse Mining Ltd",
     "prev_close": 0.22,
     "price": 0.22,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 0.68,
     "year_low": 0.17
   },
@@ -139,19 +139,19 @@
     "name": "BHP Group Ltd",
     "prev_close": 57.8,
     "price": 58.57,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 68.77,
     "year_low": 43.96
   },
   "BTC-USD": {
     "currency": null,
     "day_high": 50642.89,
-    "day_low": 48125.55,
+    "day_low": 47712.13,
     "day_open": 50013.44,
     "name": "Bitcoin/US Dollar FX Spot Rate",
     "prev_close": 50014.65,
-    "price": 48287.65,
-    "ts": "2026-12-10T08:21:15Z",
+    "price": 47712.03,
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 97866.77,
     "year_low": 40971.47
   },
@@ -162,10 +162,10 @@
     "day_open": 89.89,
     "name": "ICE Brent Crude (Feb'27)",
     "prev_close": 89.7,
-    "price": 89.69,
-    "ts": "2026-12-10T08:21:15Z",
-    "year_high": 90.22,
-    "year_low": 0.0
+    "price": 89.8,
+    "ts": "2026-12-10T08:50:05Z",
+    "year_high": 126.41,
+    "year_low": 58.72
   },
   "CBA.AX": {
     "currency": "AUD",
@@ -175,7 +175,7 @@
     "name": "Commonwealth Bank of Australia",
     "prev_close": 172.74,
     "price": 172.0,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 185.59,
     "year_low": 146.98
   },
@@ -186,10 +186,10 @@
     "day_open": 82.36,
     "name": "WTI Crude (Jan'27)",
     "prev_close": 82.01,
-    "price": 81.86,
-    "ts": "2026-12-10T08:21:15Z",
-    "year_high": 82.38,
-    "year_low": 0.0
+    "price": 82.01,
+    "ts": "2026-12-10T08:50:05Z",
+    "year_high": 119.48,
+    "year_low": 54.98
   },
   "CSL.AX": {
     "currency": "AUD",
@@ -199,31 +199,31 @@
     "name": "CSL Limited",
     "prev_close": 199.0,
     "price": 195.07,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 210.65,
     "year_low": 90.0
   },
   "DE10Y-DE": {
     "currency": null,
     "day_high": 3.1735,
-    "day_low": 3.1594,
+    "day_low": 3.1577,
     "day_open": 3.1684,
     "name": "German 10 Year Bond",
     "prev_close": 3.1844,
-    "price": 3.1615,
-    "ts": "2026-12-10T08:21:15Z",
-    "year_high": 99.79,
-    "year_low": 3.16
+    "price": 3.1587,
+    "ts": "2026-12-10T08:50:05Z",
+    "year_high": 3.65,
+    "year_low": 2.64
   },
   "DX-Y.NYB": {
     "currency": "USD",
-    "day_high": 104.946,
+    "day_high": 104.958,
     "day_low": 104.563,
     "day_open": 104.701,
     "name": "ICE U.S. Dollar Index",
     "prev_close": 104.65299999999999,
-    "price": 104.937,
-    "ts": "2026-12-10T08:21:15Z",
+    "price": 104.91,
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 105.31,
     "year_low": 95.55
   },
@@ -235,31 +235,31 @@
     "name": "S&P 500 Index",
     "prev_close": 7257.08,
     "price": 7258.07,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 7844.52,
     "year_low": 6316.91
   },
   "ETH-USD": {
     "currency": "USD",
     "day_high": 1515.92,
-    "day_low": 1467.3,
+    "day_low": 1454.7,
     "day_open": 1502.73,
     "name": "Ether/USD Coinbase",
     "prev_close": 1504.1399999999999,
-    "price": 1476.34,
-    "ts": "2026-12-10T08:21:15Z",
+    "price": 1455.12,
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 1515.92,
     "year_low": 0.0
   },
   "EURUSD=X": {
     "currency": null,
     "day_high": 1.0897,
-    "day_low": 1.0847,
+    "day_low": 1.0846,
     "day_open": 1.0889,
     "name": "EUR/USD",
     "prev_close": 1.0888,
-    "price": 1.0847,
-    "ts": "2026-12-10T08:21:15Z",
+    "price": 1.0851,
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 1.21,
     "year_low": 1.08
   },
@@ -271,21 +271,21 @@
     "name": "Fortescue Ltd",
     "prev_close": 14.219999999999999,
     "price": 14.28,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 23.38,
     "year_low": 13.11
   },
   "GB10Y-GB": {
     "currency": null,
-    "day_high": 5.1117,
+    "day_high": 5.1141,
     "day_low": 5.1002,
     "day_open": 5.1053,
     "name": "British 10 Year Gilt",
     "prev_close": 5.117,
-    "price": 5.1045,
-    "ts": "2026-12-10T08:21:15Z",
-    "year_high": 100.99,
-    "year_low": 5.1
+    "price": 5.1097,
+    "ts": "2026-12-10T08:50:05Z",
+    "year_high": 5.53,
+    "year_low": 4.23
   },
   "GBPUSD=X": {
     "currency": null,
@@ -293,9 +293,9 @@
     "day_low": 1.3008,
     "day_open": 1.3051,
     "name": "GBP/USD",
-    "prev_close": 1.3051,
-    "price": 1.3008,
-    "ts": "2026-12-10T08:21:15Z",
+    "prev_close": 1.3051000000000001,
+    "price": 1.3019,
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 1.39,
     "year_low": 1.29
   },
@@ -305,9 +305,9 @@
     "day_low": 3776.7,
     "day_open": 3857.7,
     "name": "Gold COMEX (Feb'27)",
-    "prev_close": 3801.8,
-    "price": 3778.3,
-    "ts": "2026-12-10T08:21:15Z",
+    "prev_close": 3801.7999999999997,
+    "price": 3790.7,
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 5586.2,
     "year_low": 3425.2
   },
@@ -317,9 +317,9 @@
     "day_low": 5.5285,
     "day_open": 5.687,
     "name": "Copper (Mar'27)",
-    "prev_close": 5.657500000000001,
-    "price": 5.5925,
-    "ts": "2026-12-10T08:21:15Z",
+    "prev_close": 5.6575,
+    "price": 5.564,
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 6.93,
     "year_low": 5.22
   },
@@ -330,10 +330,10 @@
     "day_open": 2.655,
     "name": "Japan 10 Year Bond",
     "prev_close": 2.638,
-    "price": 2.636,
-    "ts": "2026-12-10T08:21:15Z",
-    "year_high": 101.37,
-    "year_low": 2.62
+    "price": 2.639,
+    "ts": "2026-12-10T08:50:05Z",
+    "year_high": 3.14,
+    "year_low": 1.91
   },
   "LYC.AX": {
     "currency": "AUD",
@@ -343,7 +343,7 @@
     "name": "Lynas Rare Earths Limited",
     "prev_close": 13.61,
     "price": 14.57,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 22.37,
     "year_low": 10.69
   },
@@ -355,7 +355,7 @@
     "name": "Mineral Resources Limited",
     "prev_close": 40.21,
     "price": 41.11,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 74.94,
     "year_low": 37.29
   },
@@ -367,7 +367,7 @@
     "name": "Macquarie Group Ltd",
     "prev_close": 237.97,
     "price": 238.79,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 267.91,
     "year_low": 189.87
   },
@@ -379,7 +379,7 @@
     "name": "Microsoft Corporation",
     "prev_close": 476.88,
     "price": 457.89,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 559.15,
     "year_low": 349.2
   },
@@ -390,9 +390,9 @@
     "day_open": 3.678,
     "name": "Natural Gas (Jan'27)",
     "prev_close": 3.648,
-    "price": 3.604,
-    "ts": "2026-12-10T08:21:15Z",
-    "year_high": 3.7,
+    "price": 3.609,
+    "ts": "2026-12-10T08:50:05Z",
+    "year_high": 7.83,
     "year_low": 0.0
   },
   "NQ=F": {
@@ -403,7 +403,7 @@
     "name": "NASDAQ 100 Index",
     "prev_close": 26691.376999999997,
     "price": 26852.439,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 31361.37,
     "year_low": 22841.42
   },
@@ -415,7 +415,7 @@
     "name": "Northern Star Resources Ltd",
     "prev_close": 23.8,
     "price": 24.5,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 31.96,
     "year_low": 17.07
   },
@@ -427,7 +427,7 @@
     "name": "NVIDIA Corporation",
     "prev_close": 129.85999999999999,
     "price": 132.82,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 243.37,
     "year_low": 124.5
   },
@@ -438,8 +438,8 @@
     "day_open": 0.5432,
     "name": "NZD/USD",
     "prev_close": 0.5435,
-    "price": 0.5395,
-    "ts": "2026-12-10T08:21:15Z",
+    "price": 0.5402,
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 0.61,
     "year_low": 0.54
   },
@@ -451,7 +451,7 @@
     "name": "Orica Limited",
     "prev_close": 22.34,
     "price": 22.45,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 26.47,
     "year_low": 18.58
   },
@@ -462,20 +462,20 @@
     "day_open": 944.5,
     "name": "Palladium (Mar'27)",
     "prev_close": 933.4,
-    "price": 929.5,
-    "ts": "2026-12-10T08:21:15Z",
+    "price": 926.0,
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 2195.5,
     "year_low": 807.5
   },
   "PL=F": {
     "currency": "USD",
     "day_high": 1376.0,
-    "day_low": 1328.9,
+    "day_low": 1328.1,
     "day_open": 1376.0,
     "name": "Platinum (Jan'27)",
-    "prev_close": 1355.1000000000001,
-    "price": 1331.9,
-    "ts": "2026-12-10T08:21:15Z",
+    "prev_close": 1355.1,
+    "price": 1332.8,
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 2925.0,
     "year_low": 1202.7
   },
@@ -487,7 +487,7 @@
     "name": "PLS Group Ltd",
     "prev_close": 2.4699999999999998,
     "price": 2.51,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 6.81,
     "year_low": 2.44
   },
@@ -499,7 +499,7 @@
     "name": "Rio Tinto Limited",
     "prev_close": 149.83,
     "price": 152.05,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 195.84,
     "year_low": 133.39
   },
@@ -511,7 +511,7 @@
     "name": "Russell 2000 Index",
     "prev_close": 2716.495,
     "price": 2734.855,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 3069.71,
     "year_low": 2404.99
   },
@@ -523,7 +523,7 @@
     "name": "Sunshine Metals Ltd",
     "prev_close": 0.022000000000000002,
     "price": 0.021,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 0.05,
     "year_low": 0.02
   },
@@ -534,8 +534,8 @@
     "day_open": 47.055,
     "name": "Silver COMEX (Mar'27)",
     "prev_close": 45.891999999999996,
-    "price": 45.105,
-    "ts": "2026-12-10T08:21:15Z",
+    "price": 45.135,
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 121.79,
     "year_low": 37.96
   },
@@ -547,7 +547,7 @@
     "name": "Santos Limited",
     "prev_close": 9.53,
     "price": 9.54,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 10.45,
     "year_low": 5.9
   },
@@ -559,7 +559,7 @@
     "name": "Tennant Minerals Ltd",
     "prev_close": 0.0055,
     "price": 0.0055,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 0.01,
     "year_low": 0.01
   },
@@ -571,7 +571,7 @@
     "name": "Tesla Inc",
     "prev_close": 364.7,
     "price": 349.02,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 498.83,
     "year_low": 297.38
   },
@@ -583,7 +583,7 @@
     "name": "Tesoro Gold Ltd",
     "prev_close": 0.77,
     "price": 0.75,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 1.44,
     "year_low": 0.64
   },
@@ -593,11 +593,11 @@
     "day_low": 4.765,
     "day_open": 4.803,
     "name": "U.S. 2 Year Treasury",
-    "prev_close": 4.78,
-    "price": 4.792,
-    "ts": "2026-12-10T08:21:15Z",
-    "year_high": 4.81,
-    "year_low": 0.0
+    "prev_close": 4.779999999999999,
+    "price": 4.786,
+    "ts": "2026-12-10T08:50:05Z",
+    "year_high": 5.03,
+    "year_low": 3.37
   },
   "US30Y": {
     "currency": null,
@@ -606,20 +606,20 @@
     "day_open": 5.335,
     "name": "U.S. 30 Year Treasury",
     "prev_close": 5.312,
-    "price": 5.314,
-    "ts": "2026-12-10T08:21:15Z",
-    "year_high": 5.34,
-    "year_low": 0.0
+    "price": 5.312,
+    "ts": "2026-12-10T08:50:05Z",
+    "year_high": 5.73,
+    "year_low": 4.6
   },
   "USDJPY=X": {
     "currency": null,
-    "day_high": 161.17,
+    "day_high": 161.18,
     "day_low": 160.75,
     "day_open": 161.06,
     "name": "USD/JPY",
     "prev_close": 161.01999999999998,
     "price": 161.13,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 163.98,
     "year_low": 152.1
   },
@@ -631,7 +631,7 @@
     "name": "Woodside Energy Group Ltd",
     "prev_close": 33.99,
     "price": 33.67,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 35.82,
     "year_low": 22.25
   },
@@ -643,7 +643,7 @@
     "name": "Dow Jones Industrial Average",
     "prev_close": 50738.799999999996,
     "price": 50735.17,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 54744.33,
     "year_low": 45057.28
   },
@@ -655,7 +655,7 @@
     "name": "Australia All Ordinaries",
     "prev_close": 9193.800000000001,
     "price": 9209.2,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 9474.8,
     "year_low": 8454.9
   },
@@ -667,7 +667,7 @@
     "name": "S&P/ASX 200",
     "prev_close": 9084.4,
     "price": 9096.5,
-    "ts": "2026-12-10T08:21:15Z",
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 9296.7,
     "year_low": 8262.4
   },
@@ -677,21 +677,21 @@
     "day_low": 4.925,
     "day_open": 4.963,
     "name": "U.S. 10 Year Treasury",
-    "prev_close": 4.937,
-    "price": 4.947,
-    "ts": "2026-12-10T08:21:15Z",
-    "year_high": 4.97,
-    "year_low": 0.0
+    "prev_close": 4.936999999999999,
+    "price": 4.943,
+    "ts": "2026-12-10T08:50:05Z",
+    "year_high": 5.37,
+    "year_low": 3.93
   },
   "^VIX": {
     "currency": "USD",
-    "day_high": 21.79,
+    "day_high": 22.16,
     "day_low": 21.6,
     "day_open": 21.7,
     "name": "CBOE Volatility Index",
     "prev_close": 20.73,
-    "price": 21.69,
-    "ts": "2026-12-10T08:21:15Z",
+    "price": 22.01,
+    "ts": "2026-12-10T08:50:05Z",
     "year_high": 40.03,
     "year_low": 13.38
   }
